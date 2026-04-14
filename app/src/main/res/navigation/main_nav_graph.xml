@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main_nav_graph"
+    app:startDestination="@id/nav_articles">
+
+    <!-- This defines our "Articles" screen -->
+    <fragment
+        android:id="@+id/nav_articles"
+        android:name="com.example.modernnewsapp.ui.articles.ArticlesFragment"
+        android:label="Articles"
+        tools:layout="@layout/fragment_articles" />
+
+    <!-- This defines our "Videos" screen -->
+    <fragment
+        android:id="@+id/nav_videos"
+        android:name="com.example.modernnewsapp.ui.videos.VideosFragment"
+        android:label="Video News"
+        tools:layout="@layout/fragment_videos" />
+
+    <!-- The "Saved" fragment is now gone -->
+
+</navigation>

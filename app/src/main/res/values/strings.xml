@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">ModernNewsApp</string>
+    <string name="article_image">Article Image</string>
+    <string name="headlines_only">Headlines Only</string>
+</resources>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- These are the only colors we need for our blue theme -->
+    <color name="app_primary_blue">#2196F3</color>
+    <color name="app_primary_blue_dark">#1976D2</color>
+
+    <!-- This is for the tabs -->
+    <color name="tab_text_unselected">#B0FFFFFF</color>
+
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>

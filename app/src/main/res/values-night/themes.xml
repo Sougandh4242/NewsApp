@@ -1,0 +1,13 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.ModernNewsApp" parent="Theme.Material3.DayNight.NoActionBar">
+        <!--
+          This is the default Night theme.
+          It will give you the Pink/Purple toolbar, but it WILL NOT CRASH.
+        -->
+        <item name="colorPrimary">@color/app_primary_blue</item>
+        <item name="colorPrimaryVariant">@color/app_primary_blue_dark</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="android:statusBarColor">?attr/colorPrimaryVariant</item>
+    </style>
+</resources>
